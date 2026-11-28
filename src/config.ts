@@ -3,10 +3,10 @@
 // Ainda falta preencher CONTACT antes de publicar (marcado com TODO).
 
 /** Dígitos em formato internacional (ex: 5511999998888). Usado nos links wa.me. */
-export const WHATSAPP_NUMBER = '5565998007684';
+export const WHATSAPP_NUMBER = '5565999497894';
 
 /** Como o número aparece escrito no cabeçalho. */
-export const WHATSAPP_DISPLAY = '+55 65 99800-7684';
+export const WHATSAPP_DISPLAY = '+55 65 99949-7894';
 
 export const CONTACT = {
 	cnpj: '50.082.704/0001-29',
